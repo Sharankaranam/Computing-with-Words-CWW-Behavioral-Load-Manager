@@ -7,7 +7,7 @@ import xml.etree.ElementTree as ET
 DB_PATH = os.path.join(os.path.dirname(__file__), "livewell.db")
 SCHEMA_PATH = os.path.join(os.path.dirname(__file__), "schema.sql")
 JSON_EXPORT_PATH = os.path.join(os.path.dirname(__file__), "livewell_data.json")
-DOCX_PATH = "/Users/saisharankaranam/Desktop/FUZZY-1/LIVE WELL FINAL.docx"
+DOCX_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "LIVE WELL FINAL.docx")
 
 
 def get_db_connection():
